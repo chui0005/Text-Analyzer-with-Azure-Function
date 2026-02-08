@@ -1,0 +1,13 @@
+### Test GET request
+GET http://localhost:7071/api/TextAnalyzer?text=Serverless%20computing%20is%20amazing.%20It%20scales%20automatically.
+
+### Test POST request
+POST http://localhost:7071/api/TextAnalyzer
+Content-Type: application/json
+
+{
+  "text": "Serverless computing is amazing. It scales automatically."
+}
+
+### Test GetAnalysisHistory
+GET http://localhost:7071/api/GetAnalysisHistory?limit=5
